@@ -1,4 +1,4 @@
- {
+[ {
     "name": "Potion of Healing",
     "type": "potion",
     "rarity": "common",
@@ -158,3 +158,5 @@
     "rarity": "rare",
     "consumable": false,
     "effect": "3 charges; turn a failed Dex save into a success (attunement)."
+
+   ]
