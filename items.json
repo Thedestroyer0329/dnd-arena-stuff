@@ -1,0 +1,160 @@
+ {
+    "name": "Potion of Healing",
+    "type": "potion",
+    "rarity": "common",
+    "consumable": true,
+    "effect": "Regain 2d4+2 HP."
+  },
+  {
+    "name": "Potion of Greater Healing",
+    "type": "potion",
+    "rarity": "uncommon",
+    "consumable": true,
+    "effect": "Regain 4d4+4 HP."
+  },
+  {
+    "name": "Potion of Superior Healing",
+    "type": "potion",
+    "rarity": "rare",
+    "consumable": true,
+    "effect": "Regain 8d4+8 HP."
+  },
+  {
+    "name": "Potion of Supreme Healing",
+    "type": "potion",
+    "rarity": "very rare",
+    "consumable": true,
+    "effect": "Regain 10d4+20 HP."
+  },
+  {
+    "name": "Potion of Climbing",
+    "type": "potion",
+    "rarity": "common",
+    "consumable": true,
+    "effect": "Climb speed equal to walking speed for 1 hour."
+  },
+  {
+    "name": "Potion of Resistance",
+    "type": "potion",
+    "rarity": "uncommon",
+    "consumable": true,
+    "effect": "Resistance to one damage type for 1 hour."
+  },
+  {
+    "name": "Potion of Speed",
+    "type": "potion",
+    "rarity": "very rare",
+    "consumable": true,
+    "effect": "Haste for 1 minute, no concentration."
+  },
+  {
+    "name": "Spell Scroll (1st level)",
+    "type": "scroll",
+    "rarity": "common",
+    "consumable": true,
+    "effect": "A random 1st-level spell."
+  },
+  {
+    "name": "Spell Scroll (3rd level)",
+    "type": "scroll",
+    "rarity": "uncommon",
+    "consumable": true,
+    "effect": "A random 3rd-level spell."
+  },
+  {
+    "name": "Spell Scroll (5th level)",
+    "type": "scroll",
+    "rarity": "rare",
+    "consumable": true,
+    "effect": "A random 5th-level spell."
+  },
+  {
+    "name": "Pouch of Gold (100 gp)",
+    "type": "currency",
+    "rarity": "common",
+    "consumable": true,
+    "effect": "100 gold pieces."
+  },
+  {
+    "name": "+1 Weapon",
+    "type": "weapon",
+    "rarity": "uncommon",
+    "consumable": false,
+    "effect": "+1 to attack and damage rolls."
+  },
+  {
+    "name": "+2 Weapon",
+    "type": "weapon",
+    "rarity": "rare",
+    "consumable": false,
+    "effect": "+2 to attack and damage rolls."
+  },
+  {
+    "name": "+3 Weapon",
+    "type": "weapon",
+    "rarity": "very rare",
+    "consumable": false,
+    "effect": "+3 to attack and damage rolls."
+  },
+  {
+    "name": "+1 Armor",
+    "type": "armor",
+    "rarity": "rare",
+    "consumable": false,
+    "effect": "+1 AC."
+  },
+  {
+    "name": "Cloak of Protection",
+    "type": "wondrous",
+    "rarity": "uncommon",
+    "consumable": false,
+    "effect": "+1 AC and saving throws (attunement)."
+  },
+  {
+    "name": "Boots of Elvenkind",
+    "type": "wondrous",
+    "rarity": "uncommon",
+    "consumable": false,
+    "effect": "Advantage on Stealth checks to move silently."
+  },
+  {
+    "name": "Bag of Holding",
+    "type": "wondrous",
+    "rarity": "uncommon",
+    "consumable": false,
+    "effect": "Holds far more than it should."
+  },
+  {
+    "name": "Ring of Protection",
+    "type": "ring",
+    "rarity": "rare",
+    "consumable": false,
+    "effect": "+1 AC and saving throws (attunement)."
+  },
+  {
+    "name": "Amulet of Health",
+    "type": "wondrous",
+    "rarity": "rare",
+    "consumable": false,
+    "effect": "Constitution becomes 19 (attunement)."
+  },
+  {
+    "name": "Cloak of Displacement",
+    "type": "wondrous",
+    "rarity": "rare",
+    "consumable": false,
+    "effect": "Attackers have disadvantage until you take damage (attunement)."
+  },
+  {
+    "name": "Belt of Hill Giant Strength",
+    "type": "wondrous",
+    "rarity": "rare",
+    "consumable": false,
+    "effect": "Strength becomes 21 (attunement)."
+  },
+  {
+    "name": "Ring of Evasion",
+    "type": "ring",
+    "rarity": "rare",
+    "consumable": false,
+    "effect": "3 charges; turn a failed Dex save into a success (attunement)."
